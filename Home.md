@@ -1,6 +1,6 @@
 This version of [allenCCF repository](https://github.com/cortex-lab/allenCCF) allows to get not only the probe tract in Allen atlas space, but also coordinates of each electrode together with corresponding anatomical labels. Each label comes in 2 versions: one according to the standard Allen atlas (CCF) and one according to the [updated atlas](https://kimlab.io/brain-map/atlas/) from Kim's lab (FP), which aimed to resolved anatomical discrepancies between Allen and Paxinos atlases. 
 
-To process your histology, add the [npy-matlab](https://github.com/kwikteam/npy-matlab) to your Matlab path and follow the instructions from the original [wiki](https://github.com/cortex-lab/allenCCF/wiki).
+To process your histology, add the [npy-matlab](https://github.com/kwikteam/npy-matlab) repo to your Matlab path and follow the instructions from the original [wiki](https://github.com/cortex-lab/allenCCF/wiki).
 
 When you have your probe tracts, run **Display_Probe_and_Get_Electrodes.m** instead of **Display_Probe_Track.m**. This will generate coordinates of each row of electrodes along the probes (=shanks).
 
