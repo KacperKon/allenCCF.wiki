@@ -2,7 +2,7 @@ This version of [allenCCF repository](https://github.com/cortex-lab/allenCCF) al
 
 To process your histology, add the [npy-matlab](https://github.com/kwikteam/npy-matlab) repo to your Matlab path and follow the instructions from the original [wiki](https://github.com/cortex-lab/allenCCF/wiki).
 
-When you have your probe tracts, run **Display_Probe_and_Get_Electrodes.m** instead of **Display_Probe_Track.m**. This will generate coordinates of each row of electrodes along the probes (=shanks).
+When you have the probe tracts, run **Display_Probe_and_Get_Electrodes.m** instead of **Display_Probe_Track.m**. This will generate coordinates of each row of electrodes along the probes (=shanks).
 
 Next, run **Convert_Electrodes_CCF_to_FP.m** to get full list of electrode rows together with corresponding anatomical labels in both reference frames. It will be saved as .csv file.
 
