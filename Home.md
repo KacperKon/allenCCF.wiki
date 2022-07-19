@@ -1,4 +1,4 @@
-This version of allenCCF repository allows to get not only the probe tract in Allen atlas space, but also coordinates of each electrode together with corresponding anatomical labels. Each label comes in 2 versions: one according to the standard Allen atlas (CCF) and one according to the [updated atlas](https://kimlab.io/brain-map/atlas/) from Kim's lab (FP), which aimed to resolved anatomical discrepancies between Allen and Paxinos. 
+This version of allenCCF repository allows to get not only the probe tract in Allen atlas space, but also coordinates of each electrode together with corresponding anatomical labels. Each label comes in 2 versions: one according to the standard Allen atlas (CCF) and one according to the [updated atlas](https://kimlab.io/brain-map/atlas/) from Kim's lab (FP), which aimed to resolved anatomical discrepancies between Allen and Paxinos atlases. 
 
 To process your histology, follow the instructions from the original [wiki](https://github.com/cortex-lab/allenCCF/wiki).
 
