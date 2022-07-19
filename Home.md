@@ -7,8 +7,8 @@ When you have your probe tracts, run **Display_Probe_and_Get_Electrodes.m** inst
 Next, run **Convert_Electrodes_CCF_to_FP.m** to get full list of electrode rows together with corresponding anatomical labels in both reference frames. It will be saved as .csv file.
 
 So the full pipeline for processing histology is:
-**Process_Histology.m** - preprocess your images - run this section by section, otherwise it doesn't work
-**Navigate_Atlas_and_Register_Slices.m** - coregister images to Allen atlas, then trace all probes (=shanks)
-**Display_Probe_and_Get_Electrodes.m** - display tracts and store coordinates
-**Convert_Electrodes_CCF_to_FP.m** - save anatomical labels
+#**Process_Histology.m** - preprocess your images - run this section by section, otherwise it doesn't work
+#**Navigate_Atlas_and_Register_Slices.m** - coregister images to Allen atlas, then trace all probes (=shanks)
+#**Display_Probe_and_Get_Electrodes.m** - display tracts and store coordinates
+#**Convert_Electrodes_CCF_to_FP.m** - save anatomical labels
 
